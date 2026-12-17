@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011325-C6DD-FinitePositiveNaturalDensityBoundsCommonDifferenceGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f6d003eed60083e69ee40a397a4515a3ca9b93206b4250b25827261919e111df",
+      "source": {
+        "revision": "cdaee97eded852978ed3e58e87921127abb6e5be",
+        "path": "README.md",
+        "sha256": "a49532c2788f3442e96384d6a6b280032a5f97a830d694418ba6f71f4a84ea04",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 50, third paragraph, sentence beginning “In fact, this holds for the intersection”",
+        "prior_credit": "Erdős and Graham report the finite-intersection result. Theorems 2 and 5 in Stewart’s survey give the result for positive upper asymptotic density. Stewart credits Ruzsa for Theorem 2 and cites Stewart and Tijdeman for Theorem 5."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 1$ and let $A_1,\\ldots,A_n\\subseteq\\mathbb{N}$ each have positive natural density. Then $\\bigcap_{i=1}^{n}D(A_i)$ has bounded gaps.",
+          "title": "Positive natural density gives bounded gaps in common recurring differences",
+          "value": "A single gap bound witnesses that each interval contains a difference recurring in every set of an arbitrary finite nonempty family."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 1$，且 $A_1,\\ldots,A_n\\subseteq\\mathbb{N}$ 均具有正自然密度。则共同差集 $\\bigcap_{i=1}^{n}D(A_i)$ 的间隔有界。",
+          "title": "有限多个正自然密度集合的共同反复差值间隔有界",
+          "value": "用统一的间隔上界表达任意有限非空族中的所有集合在每个指定长度区间内都有共同的反复差值。"
+        }
+      }
+    }
+  }
 }
